@@ -1,0 +1,202 @@
+/* Paleta: cinza elegante + detalhes rosa */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f8f8f8;
+    color: #fffdfd;
+    text-align: center;
+  }
+  
+  /* Vídeo de fundo */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -1; /* deixa o vídeo atrás de tudo */
+  object-fit: cover; /* cobre toda a tela */
+  filter: brightness(60%); /* escurece para o texto ficar visível */
+}
+
+/* Conteúdo em cima do vídeo */
+.conteudo {
+  position: relative;
+  z-index: 1;
+  color: #fff; /* texto branco por cima do fundo */
+}
+
+/* Ajuste do fundo do body */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: none; /* remove fundo sólido */
+}
+  /* Botão para ativar música */
+#play-music {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid #fff;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  z-index: 10;
+  transition: 0.3s;
+}
+
+#play-music:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+  
+  /* Cabeçalho */
+  .topo {
+    background: #fffbfb;
+    padding: 1rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  .topo h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #444;
+    font-weight: 600;
+  }
+  .topo ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+    padding: 0;
+    margin-top: .6rem;
+  }
+  .topo a {
+    text-decoration: none;
+    color: #4b4b4b;
+    font-weight: bold;
+    transition: 0.2s;
+  }
+  .topo a:hover {
+    color: #c76c8d; /* rosa discreto */
+  }
+  
+  /* Seções */
+  .secao {
+    padding: 2.2rem 1rem;
+  }
+  .secao h2 {
+    color: #c76c8d;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+  }
+  
+  /* Sobre mim */
+  .sobre {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+  }
+  .foto {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #e6e6e6;
+    box-shadow: 0 4px 12px rgba(233, 230, 230, 0.1);
+  }
+  .sobre .texto {
+    max-width: 400px;
+    text-align: justify;
+  }
+  #contato {
+    text-align: center;
+    margin: 50px 0;
+    padding: 20px;
+  }
+  
+  #contato h2 {
+    color: #c76c8d; /* cinza elegante */
+    margin-bottom: 10px;
+  }
+  
+  #contato p {
+    color: #f1eded;
+    margin-bottom: 15px;
+  }
+  
+  .social-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #c76c8d;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  
+  .social-links a:hover {
+    color: #c77dff; /* lilás delicado ao passar o mouse */
+  }
+  
+  /* Projetos */
+  .projetos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+  .card {
+    background: #a5a2a2;
+    border-radius: 10px;
+    padding: 1rem;
+    width: 230px;
+    box-shadow: 0 3px 10px rgba(201, 26, 26, 0.08);
+    transition: transform .2s;
+  }
+  .card:hover {
+    transform: scale(1.03);
+  }
+  
+  /* Formulário */
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+    max-width: 350px;
+    margin: auto;
+  }
+  input, textarea {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: .6rem;
+    font-size: 1rem;
+    background: #fff;
+  }
+  button {
+    background: #c76c8d;
+    border: none;
+    border-radius: 8px;
+    padding: .8rem;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  button:hover {
+    background: #a25271;
+  }
+  #msgRetorno {
+    font-size: 0.9rem;
+    margin-top: .5rem;
+  }
+  
+  /* Rodapé */
+  footer {
+    background: #e0e0e0;
+    padding: 1rem;
+    font-size: .9rem;
+    color: #444;
+    margin-top: 2rem;
+  }

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portfólio — THALIANDRA</title>
+  <link rel="stylesheet" href="por.css">
+</head>
+<body>
+  <div class="conteudo">
+  <header class="topo">
+    <h1>🕷️THALI🕷️</h1>
+      <nav>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+       </ul>
+      </nav>
+  </div>
+  <section id="sobre" class="secao sobre">
+    <img src="ftaranha.jpg" alt="Foto de perfil" class="foto">
+    <div class="texto">
+      <h2>Sobre mim</h2>
+      <p>Sou apaixonada pelo universo da tecnologia e da inovação. Gosto de transformar ideias em soluções criativas que unem funcionalidade e estética, sempre prezando pela experiência do usuário. Busco constantemente aprender e evoluir, trazendo maturidade, delicadeza e dedicação em cada projeto que desenvolvo. Meu objetivo é crescer profissionalmente na área da tecnologia, contribuindo com projetos que façam a diferença e inspirem outras pessoas.</p>
+    </div>
+  </section>
+  <video autoplay muted loop id="bg-video">
+    <source src="vdmulher.mp4" type="video/mp4">
+    Seu navegador não suporta vídeos de fundo.
+  </video>
+  
+  <!-- Música de fundo -->
+  <audio id="bg-music" loop>
+    <source src="Sunflower.mp3" type="audio/mp3">
+    Seu navegador não suporta áudio.
+  </audio>
+  
+  <!-- Botão para ativar a música -->
+  <button id="play-music">🎵 Ativar Música</button>
+</header>
+  <section id="contato">
+    <h2>Siga-me</h2>
+    <p>Você pode me encontrar também nas minhas redes sociais:</p>
+    <div class="social-links">
+      <a href="https://www.tiktok.com/@7halimarques?_t=ZS-90EBOC7JWug&_r=1" target="_blank">TikTok</a>
+      <a href="https://github.com/Thalimarques" target="_blank">GitHub</a>
+      <a href="https://www.instagram.com/th4li_m4rques?igsh=MTJ0ajd5b3gyZG1lbg%3D%3D&utm_source=qr" target="_blank">Instagram</a>
+    </div>
+  </section>
+  <section id="projetos" class="secao">
+    <h2>Meus Projetos</h2>
+    <div class="projetos">
+      <div class="card">
+        <h3>Plataforma Web Responsiva:</h3>
+        <p>Um site moderno e adaptável para diferentes dispositivos, pensado para oferecer navegação simples e intuitiva.</p>
+      </div>
+      <div class="card">
+        <h3>Aplicação de Estudos Personalizados:</h3>
+        <p>Sistema desenvolvido para organizar rotinas de estudo de forma prática e dinâmica, utilizando tecnologia para apoiar a aprendizagem.</p>
+      </div>
+      <div class="card">
+        <h3>Portfólio Interativo:</h3>
+        <p>Este próprio portfólio, criado com HTML, CSS e JavaScript, com design limpo, cores suaves e funcionalidades modernas que representam minha identidade profissional.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="secao">
+    <h2>Contato</h2>
+    <form id="formContato">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <input type="email" id="email" placeholder="Seu e-mail" required>
+      <textarea id="mensagem" placeholder="Sua mensagem..." required></textarea>
+      <button type="submit">Enviar</button>
+      <p id="msgRetorno"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>© <span id="ano"></span> THALI | Feito com carinho 💕</p>
+  </footer>
+
+  <script src="por.js"></script>
+</body>
+</html>
